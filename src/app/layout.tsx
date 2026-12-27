@@ -15,6 +15,10 @@ export const metadata: Metadata = {
     "Next.js",
     "Tailwind CSS",
   ],
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
