@@ -7,4 +7,4 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS**, re
 npm install
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000).
+Open [https://sumithra-rajendran-portfolio.vercel.app/].
